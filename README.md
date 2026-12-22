@@ -63,9 +63,43 @@ I'm Sami Ur Rehman, a Python Developer specializing in Django and Django REST Fr
 
 <!-- Add your real project repository links here -->
 
-- **E-commerce API** — Product, cart and order management.
-- **Portfolio Website** — Personal developer portfolio.
-- **Django Projects** — Backend applications and API development.
+## 🚀 Featured Projects
+
+### 🛒 [ShopZone – Full Stack E-Commerce Website](https://github.com/saminuxit/ShopZone-Django-DRF)
+
+A full-stack e-commerce application built with Django and Django REST Framework, integrated with a JavaScript frontend.
+
+**Key Features:**
+- User registration, login, JWT authentication, and email account activation.
+- Product listing, product details, and admin-managed products.
+- Shopping cart with quantity updates and item removal.
+- Customer dashboard and profile management.
+- Checkout, order placement, and order status management.
+- Application logging and error monitoring.
+
+**Tech Stack:** Python, Django, Django REST Framework, Simple JWT, SQLite, HTML, CSS, JavaScript, Fetch API.
+
+### 🌐 [SamiNuxIT – Developer Portfolio](https://github.com/saminuxit/My-Portfolio-Porject-APIs-)
+
+A personal portfolio project featuring a Django REST Framework backend and a React-based frontend, connected through REST APIs.
+
+**Tech Stack:** Python, Django REST Framework, React, JavaScript, REST APIs.
+
+### 🍕 [Pizza Project](https://github.com/saminuxit/Pizza-Project)
+
+A Django-based pizza ordering application with user authentication and order management functionality.
+
+**Key Features:** User registration, login, password reset, and order management.
+
+**Tech Stack:** Python, Django.
+
+### 💻 [My Portfolio Site](https://github.com/saminuxit/My-Portfolio-Site)
+
+A personal portfolio website showcasing my development work and web development skills.
+
+**Tech Stack:** Python, Django.
+
+
 
 ---
 
