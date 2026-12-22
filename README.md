@@ -15,16 +15,16 @@
 
 ## 💫 About Me
 
-I'm Sami Ur Rehman, a Python Developer specializing in Django and Django REST Framework.
+I'm Sami Ur Rehman, a Python Backend Developer specializing in Django and Django REST Framework, with a focus on building secure, scalable, and efficient web applications.
 
-- 💻 Hands-on experience building real-world software projects.
-- 🐍 Backend development with Python and Django.
-- 🔗 Developing RESTful APIs using Django REST Framework.
-- 🔐 Implementing JWT Authentication.
-- 🗄️ Working with MySQL and SQLite databases.
-- 🌐 Developing web interfaces using HTML, CSS and JavaScript.
-- ☁️ Deploying web applications and APIs.
-- 🚀 Exploring Cloud Computing and backend technologies.
+- 💻 Building real-world web applications and backend solutions.
+- 🐍 Developing backend systems using Python and Django.
+- 🔗 Designing and developing RESTful APIs with Django REST Framework.
+- 🔐 Implementing secure authentication using JWT.
+- 🗄️ Managing relational databases with MySQL and SQLite.
+- 🌐 Integrating backend APIs with frontend applications.
+- ☁️ Deploying web applications and REST APIs.
+- 🚀 Continuously learning and exploring Cloud Computing and modern backend technologies.
 
 ---
 
@@ -59,9 +59,6 @@ I'm Sami Ur Rehman, a Python Developer specializing in Django and Django REST Fr
 
 ---
 
-## 🚀 Featured Projects
-
-<!-- Add your real project repository links here -->
 
 ## 🚀 Featured Projects
 
