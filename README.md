@@ -135,11 +135,11 @@ A full-stack personal portfolio website built with Django REST Framework and Rea
 
 ## 🤝 Connect With Me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saminuxit.eu.cc)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saminuxit)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sami-ur-rehman-b4a179369/)
 
-📧 Email: samiur5072@gmail.com
-
+📧 **Email:** samiur5072@gmail.com
 ---
 
 <div align="center">
