@@ -65,39 +65,59 @@ I'm Sami Ur Rehman, a Python Developer specializing in Django and Django REST Fr
 
 ## 🚀 Featured Projects
 
-### 🛒 [ShopZone – Full Stack E-Commerce Website](https://github.com/saminuxit/ShopZone-Django-DRF)
+### 🛒 [ShopZone – Full-Stack E-Commerce Application](https://github.com/samiurrehman687/ShopZone-Django-DRF)
 
-A full-stack e-commerce application built with Django and Django REST Framework, integrated with a JavaScript frontend.
+A full-stack e-commerce application built with Django and Django REST Framework, featuring a RESTful API backend integrated with a JavaScript frontend. Includes secure JWT authentication, product management, shopping cart functionality, and complete order processing.
 
 **Key Features:**
-- User registration, login, JWT authentication, and email account activation.
-- Product listing, product details, and admin-managed products.
-- Shopping cart with quantity updates and item removal.
-- Customer dashboard and profile management.
-- Checkout, order placement, and order status management.
-- Application logging and error monitoring.
 
-**Tech Stack:** Python, Django, Django REST Framework, Simple JWT, SQLite, HTML, CSS, JavaScript, Fetch API.
+- User registration, login, logout, JWT authentication, and email account activation.
+- Forgot password, password reset, and customer profile management.
+- Product listing, product details, and admin-managed product management.
+- Shopping cart with quantity updates, item removal, and dynamic cart count.
+- Customer dashboard with profile and account management.
+- Checkout system, order placement, and order status management.
+- RESTful API integration using JavaScript Fetch API and Async/Await.
+- Secure API endpoints with JWT authentication.
+- Application logging, error monitoring, and debugging support.
 
-### 🌐 [SamiNuxIT – Developer Portfolio](https://github.com/saminuxit/My-Portfolio-Porject-APIs-)
+**Tech Stack:** Python, Django, Django REST Framework, Simple JWT, SQLite, HTML5, CSS3, JavaScript, Fetch API, Async/Await.
 
-A personal portfolio project featuring a Django REST Framework backend and a React-based frontend, connected through REST APIs.
 
-**Tech Stack:** Python, Django REST Framework, React, JavaScript, REST APIs.
+### 🍕 [ZaikaSlice – Pizza Ordering Website](https://github.com/saminuxit/Pizza-Project)
 
-### 🍕 [Pizza Project](https://github.com/saminuxit/Pizza-Project)
+A full-stack pizza ordering web application built with Django, featuring secure user authentication, pizza customization, order management, and an admin dashboard. Deployed on PythonAnywhere.
 
-A Django-based pizza ordering application with user authentication and order management functionality.
+**Key Features:**
 
-**Key Features:** User registration, login, password reset, and order management.
+- User registration, login, email account activation, and password reset.
+- Pizza ordering with customizable toppings.
+- Customer dashboard with order history and profile management.
+- Admin dashboard for managing users, orders, and menu items.
+- Order management with options to view, update, and delete orders.
+- Secure middleware and login-required access protection.
+- Role-based dashboard access using Django mixins.
+- Application logging, input validation, and error handling.
+- Under-construction pages with proper user notifications.
 
-**Tech Stack:** Python, Django.
+**Tech Stack:** Python 3.13, Django, MySQL, HTML, CSS, JavaScript.
 
-### 💻 [My Portfolio Site](https://github.com/saminuxit/My-Portfolio-Site)
+### 💼 [SamiNuxIT – Personal Developer Portfolio](https://github.com/saminuxit/My-Portfolio-Porject-APIs-)
 
-A personal portfolio website showcasing my development work and web development skills.
+A full-stack personal portfolio website built with Django REST Framework and React, designed to showcase development skills, projects, professional experience, and backend development expertise. Features a RESTful API backend integrated with a modern React frontend.
 
-**Tech Stack:** Python, Django.
+**Key Features:**
+
+- RESTful API development using Django REST Framework.
+- Dynamic portfolio content management through backend APIs.
+- API integration between Django REST Framework and React.
+- Dedicated sections for projects, skills, professional profile, and experience.
+- Backend data management and application logic.
+- Responsive frontend built with React, HTML, and CSS.
+- Separate frontend and backend deployment architecture.
+
+**Tech Stack:** Python, Django, Django REST Framework, React, JavaScript, HTML, CSS, SQLite, MySQL, Vite.
+
 
 
 
